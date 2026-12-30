@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T09:03:55.841Z",
+  "updatedAt": "2026-12-30T09:04:30.179Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "0027-remove-element/0027-remove-element.py",
           "sha": "88d0fe48fc62f1250015b09dcb742d281beebd11",
           "lastSyncedAt": "2026-12-30T09:00:14.069Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "35",
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "problemName": "0035-search-insert-position",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/search-insert-position/",
+      "folderPath": "0035-search-insert-position/",
+      "readmePath": "0035-search-insert-position/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0035-search-insert-position.py",
+          "path": "0035-search-insert-position/0035-search-insert-position.py",
+          "sha": "07a0cdaff7ed95e32e40124cf4ee2b7dab9419dd",
+          "lastSyncedAt": "2026-12-30T09:04:30.179Z"
         }
       ]
     },
