@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T08:59:09.067Z",
+  "updatedAt": "2026-12-30T08:59:22.653Z",
   "problems": [
     {
       "frontendId": "43",
@@ -224,6 +224,26 @@
           "path": "0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.java",
           "sha": "2829f667533b354ab623fab915380aa1d96bb8ab",
           "lastSyncedAt": "2026-12-30T08:51:55.661Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "831",
+      "title": "Masking Personal Information",
+      "slug": "masking-personal-information",
+      "problemName": "0831-masking-personal-information",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/masking-personal-information/",
+      "folderPath": "0831-masking-personal-information/",
+      "readmePath": "0831-masking-personal-information/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0831-masking-personal-information.py",
+          "path": "0831-masking-personal-information/0831-masking-personal-information.py",
+          "sha": "2a0c25f39c34239920a0a13a7ea092dfab3e67d9",
+          "lastSyncedAt": "2026-12-30T08:59:22.653Z"
         }
       ]
     },
