@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:48:40.629Z",
+  "updatedAt": "2026-12-30T08:48:52.312Z",
   "problems": [
     {
       "frontendId": "7",
@@ -224,6 +224,26 @@
           "path": "0342-power-of-four/0342-power-of-four.java",
           "sha": "688fdd303d7cc1aeabc83241c123e2bba1e6db8a",
           "lastSyncedAt": "2026-12-30T08:43:55.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "628",
+      "title": "Maximum Product of Three Numbers",
+      "slug": "maximum-product-of-three-numbers",
+      "problemName": "0628-maximum-product-of-three-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-numbers/",
+      "folderPath": "0628-maximum-product-of-three-numbers/",
+      "readmePath": "0628-maximum-product-of-three-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0628-maximum-product-of-three-numbers.java",
+          "path": "0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.java",
+          "sha": "f3f74ff2e8a32aa12206e384a9e390c51500e7c3",
+          "lastSyncedAt": "2026-12-30T08:48:52.312Z"
         }
       ]
     },
