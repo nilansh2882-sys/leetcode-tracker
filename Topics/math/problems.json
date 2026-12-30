@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:54:24.373Z",
+  "updatedAt": "2026-12-30T08:55:08.075Z",
   "problems": [
     {
       "frontendId": "7",
@@ -264,6 +264,26 @@
           "path": "0415-add-strings/0415-add-strings.java",
           "sha": "717e8b20341c82be0813d9d92dc399ce6ea8ee99",
           "lastSyncedAt": "2026-12-30T08:49:25.855Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "492",
+      "title": "Construct the Rectangle",
+      "slug": "construct-the-rectangle",
+      "problemName": "0492-construct-the-rectangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-the-rectangle/",
+      "folderPath": "0492-construct-the-rectangle/",
+      "readmePath": "0492-construct-the-rectangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0492-construct-the-rectangle.java",
+          "path": "0492-construct-the-rectangle/0492-construct-the-rectangle.java",
+          "sha": "1136ca9a88349eeabbb86c698700ff48f1cef4d3",
+          "lastSyncedAt": "2026-12-30T08:55:08.075Z"
         }
       ]
     },
