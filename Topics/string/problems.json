@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T08:49:03.451Z",
+  "updatedAt": "2026-12-30T08:49:11.889Z",
   "problems": [
     {
       "frontendId": "43",
@@ -84,6 +84,26 @@
           "path": "1071-greatest-common-divisor-of-strings/1071-greatest-common-divisor-of-strings.java",
           "sha": "e7774164d5fb84a1d1cb3656283ed3b692e2fab9",
           "lastSyncedAt": "2026-12-30T08:42:47.008Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1528",
+      "title": "Shuffle String",
+      "slug": "shuffle-string",
+      "problemName": "1528-shuffle-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shuffle-string/",
+      "folderPath": "1528-shuffle-string/",
+      "readmePath": "1528-shuffle-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1528-shuffle-string.java",
+          "path": "1528-shuffle-string/1528-shuffle-string.java",
+          "sha": "f65bbceb432cb6d841f0ed405f6ff701fce2669d",
+          "lastSyncedAt": "2026-12-30T08:49:11.889Z"
         }
       ]
     },
