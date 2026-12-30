@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:39:03.184Z",
+  "updatedAt": "2026-12-30T08:39:38.016Z",
   "problems": [
     {
       "frontendId": "172",
@@ -44,6 +44,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "71fe17c926a84c9d52a89e96468972a51892defc",
           "lastSyncedAt": "2026-12-30T08:39:03.184Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1866",
+      "title": "Number of Ways to Rearrange Sticks With K Sticks Visible",
+      "slug": "number-of-ways-to-rearrange-sticks-with-k-sticks-visible",
+      "problemName": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-rearrange-sticks-with-k-sticks-visible/",
+      "folderPath": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/",
+      "readmePath": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible.java",
+          "path": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible.java",
+          "sha": "9602a0d897a918e42daf2886c1b26a366ce9e7ef",
+          "lastSyncedAt": "2026-12-30T08:39:38.016Z"
         }
       ]
     }
