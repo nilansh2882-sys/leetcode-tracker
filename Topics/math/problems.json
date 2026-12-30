@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:44:08.171Z",
+  "updatedAt": "2026-12-30T08:44:18.851Z",
   "problems": [
     {
       "frontendId": "7",
@@ -44,6 +44,26 @@
           "path": "0009-palindrome-number/0009-palindrome-number.java",
           "sha": "0d0283ae73fb837fdcc711166076a26e5d1cdda0",
           "lastSyncedAt": "2026-12-30T08:42:16.344Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "43",
+      "title": "Multiply Strings",
+      "slug": "multiply-strings",
+      "problemName": "0043-multiply-strings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/multiply-strings/",
+      "folderPath": "0043-multiply-strings/",
+      "readmePath": "0043-multiply-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0043-multiply-strings.java",
+          "path": "0043-multiply-strings/0043-multiply-strings.java",
+          "sha": "eb841204712127449002f9bda3b783cdcbd56f01",
+          "lastSyncedAt": "2026-12-30T08:44:18.851Z"
         }
       ]
     },
