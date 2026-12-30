@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-30T08:54:24.373Z",
+  "updatedAt": "2026-12-30T08:56:19.196Z",
   "problems": [
     {
       "frontendId": "43",
@@ -24,6 +24,26 @@
           "path": "0043-multiply-strings/0043-multiply-strings.java",
           "sha": "eb841204712127449002f9bda3b783cdcbd56f01",
           "lastSyncedAt": "2026-12-30T08:44:18.851Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "0258-add-digits/",
+      "readmePath": "0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0258-add-digits.java",
+          "path": "0258-add-digits/0258-add-digits.java",
+          "sha": "960e5070f578d07422518966a18960cac5430a79",
+          "lastSyncedAt": "2026-12-30T08:56:19.196Z"
         }
       ]
     },
