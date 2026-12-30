@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:47:59.137Z",
+  "updatedAt": "2026-12-30T08:48:17.530Z",
   "problems": [
     {
       "frontendId": "7",
@@ -244,6 +244,26 @@
           "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.java",
           "sha": "3ee469aaa0a707c5c5b83f0c5ab9afa3cfe79ec2",
           "lastSyncedAt": "2026-12-30T08:41:48.132Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "908",
+      "title": "Smallest Range I",
+      "slug": "smallest-range-i",
+      "problemName": "0908-smallest-range-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-range-i/",
+      "folderPath": "0908-smallest-range-i/",
+      "readmePath": "0908-smallest-range-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0908-smallest-range-i.java",
+          "path": "0908-smallest-range-i/0908-smallest-range-i.java",
+          "sha": "6de3ec8bd5366e9f9afc61b2728481cb9fc3b45c",
+          "lastSyncedAt": "2026-12-30T08:48:17.530Z"
         }
       ]
     },
