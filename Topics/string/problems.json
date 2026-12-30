@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T08:57:32.658Z",
+  "updatedAt": "2026-12-30T08:59:09.067Z",
   "problems": [
     {
       "frontendId": "43",
@@ -284,6 +284,26 @@
           "path": "1108-defanging-an-ip-address/1108-defanging-an-ip-address.java",
           "sha": "235111e798352d89e1cf84e15c6f31fd87667a45",
           "lastSyncedAt": "2026-12-30T08:49:19.511Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1190",
+      "title": "Reverse Substrings Between Each Pair of Parentheses",
+      "slug": "reverse-substrings-between-each-pair-of-parentheses",
+      "problemName": "1190-reverse-substrings-between-each-pair-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/",
+      "folderPath": "1190-reverse-substrings-between-each-pair-of-parentheses/",
+      "readmePath": "1190-reverse-substrings-between-each-pair-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1190-reverse-substrings-between-each-pair-of-parentheses.py",
+          "path": "1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.py",
+          "sha": "df485dc3df5701070f5cb4f25a901e5d2f3b7f96",
+          "lastSyncedAt": "2026-12-30T08:59:09.067Z"
         }
       ]
     },
