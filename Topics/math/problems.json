@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:41:54.231Z",
+  "updatedAt": "2026-12-30T08:42:05.825Z",
   "problems": [
     {
       "frontendId": "60",
@@ -64,6 +64,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "71fe17c926a84c9d52a89e96468972a51892defc",
           "lastSyncedAt": "2026-12-30T08:39:03.184Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "263",
+      "title": "Ugly Number",
+      "slug": "ugly-number",
+      "problemName": "0263-ugly-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number/",
+      "folderPath": "0263-ugly-number/",
+      "readmePath": "0263-ugly-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0263-ugly-number.java",
+          "path": "0263-ugly-number/0263-ugly-number.java",
+          "sha": "f1de3ef016dc64ae6a1cb6f58dea0133c4472e24",
+          "lastSyncedAt": "2026-12-30T08:42:05.825Z"
         }
       ]
     },
