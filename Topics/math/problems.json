@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T09:04:06.616Z",
+  "updatedAt": "2026-12-30T09:05:30.374Z",
   "problems": [
     {
       "frontendId": "7",
@@ -864,6 +864,26 @@
           "path": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible.java",
           "sha": "9602a0d897a918e42daf2886c1b26a366ce9e7ef",
           "lastSyncedAt": "2026-12-30T08:39:38.016Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2310",
+      "title": "Sum of Numbers With Units Digit K",
+      "slug": "sum-of-numbers-with-units-digit-k",
+      "problemName": "2310-sum-of-numbers-with-units-digit-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-numbers-with-units-digit-k/",
+      "folderPath": "2310-sum-of-numbers-with-units-digit-k/",
+      "readmePath": "2310-sum-of-numbers-with-units-digit-k/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2310-sum-of-numbers-with-units-digit-k.py",
+          "path": "2310-sum-of-numbers-with-units-digit-k/2310-sum-of-numbers-with-units-digit-k.py",
+          "sha": "ecec81b6d97c5f789c3befc641252c7c68f2fa5e",
+          "lastSyncedAt": "2026-12-30T09:05:30.374Z"
         }
       ]
     },
