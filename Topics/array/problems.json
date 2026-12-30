@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:46:19.024Z",
+  "updatedAt": "2026-12-30T08:46:34.486Z",
   "problems": [
     {
       "frontendId": "118",
@@ -104,6 +104,26 @@
           "path": "0605-can-place-flowers/0605-can-place-flowers.java",
           "sha": "4de0a830f62c6328eb332a9156fa194da0e0e7b9",
           "lastSyncedAt": "2026-12-30T08:42:38.715Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "744",
+      "title": "Find Smallest Letter Greater Than Target",
+      "slug": "find-smallest-letter-greater-than-target",
+      "problemName": "0744-find-smallest-letter-greater-than-target",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-smallest-letter-greater-than-target/",
+      "folderPath": "0744-find-smallest-letter-greater-than-target/",
+      "readmePath": "0744-find-smallest-letter-greater-than-target/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0744-find-smallest-letter-greater-than-target.java",
+          "path": "0744-find-smallest-letter-greater-than-target/0744-find-smallest-letter-greater-than-target.java",
+          "sha": "95d469a838a04905d480051be7d733bff9221dde",
+          "lastSyncedAt": "2026-12-30T08:46:34.486Z"
         }
       ]
     },
