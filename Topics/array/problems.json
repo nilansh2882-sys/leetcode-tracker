@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T09:04:30.179Z",
+  "updatedAt": "2026-12-30T09:05:44.668Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1044,6 +1044,26 @@
           "path": "1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.java",
           "sha": "86e9fb0b0ff9abf48b060021ea50ebfed3c46dc4",
           "lastSyncedAt": "2026-12-30T08:53:02.134Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1572",
+      "title": "Matrix Diagonal Sum",
+      "slug": "matrix-diagonal-sum",
+      "problemName": "1572-matrix-diagonal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-diagonal-sum/",
+      "folderPath": "1572-matrix-diagonal-sum/",
+      "readmePath": "1572-matrix-diagonal-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1572-matrix-diagonal-sum.py",
+          "path": "1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.py",
+          "sha": "76e13058959fc3a96fa469a1c1a0145561d53336",
+          "lastSyncedAt": "2026-12-30T09:05:44.668Z"
         }
       ]
     },
