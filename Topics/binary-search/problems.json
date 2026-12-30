@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-30T08:52:08.139Z",
+  "updatedAt": "2026-12-30T08:55:23.914Z",
   "problems": [
     {
       "frontendId": "69",
@@ -104,6 +104,26 @@
           "path": "0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java",
           "sha": "0ee7bfa501afd26f461866811c4732ccdeb01a01",
           "lastSyncedAt": "2026-12-30T08:47:28.628Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "441",
+      "title": "Arranging Coins",
+      "slug": "arranging-coins",
+      "problemName": "0441-arranging-coins",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/arranging-coins/",
+      "folderPath": "0441-arranging-coins/",
+      "readmePath": "0441-arranging-coins/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0441-arranging-coins.java",
+          "path": "0441-arranging-coins/0441-arranging-coins.java",
+          "sha": "2c626aa438be2eece228aee2eb74618cb340ae23",
+          "lastSyncedAt": "2026-12-30T08:55:23.914Z"
         }
       ]
     },
