@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:50:54.903Z",
+  "updatedAt": "2026-12-30T08:51:28.962Z",
   "problems": [
     {
       "frontendId": "118",
@@ -644,6 +644,26 @@
           "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.java",
           "sha": "10129a3aba653b9549b4d193abeaac033d5bfc33",
           "lastSyncedAt": "2026-12-30T08:40:52.523Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3886",
+      "title": "Sum of Sortable Integers",
+      "slug": "sum-of-sortable-integers",
+      "problemName": "3886-sum-of-sortable-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-sortable-integers/",
+      "folderPath": "3886-sum-of-sortable-integers/",
+      "readmePath": "3886-sum-of-sortable-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3886-sum-of-sortable-integers.java",
+          "path": "3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.java",
+          "sha": "ec5b6fe3f370d8e21d905c4e17f67e2b1f9f4453",
+          "lastSyncedAt": "2026-12-30T08:51:28.962Z"
         }
       ]
     }
