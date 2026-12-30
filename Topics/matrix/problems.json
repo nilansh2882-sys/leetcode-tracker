@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-30T08:48:40.629Z",
+  "updatedAt": "2026-12-30T09:05:44.668Z",
   "problems": [
     {
       "frontendId": "883",
@@ -84,6 +84,26 @@
           "path": "1351-count-negative-numbers-in-a-sorted-matrix/1351-count-negative-numbers-in-a-sorted-matrix.java",
           "sha": "5db471e9e53482e67cb9f7272e199db01224c652",
           "lastSyncedAt": "2026-12-30T08:46:07.199Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1572",
+      "title": "Matrix Diagonal Sum",
+      "slug": "matrix-diagonal-sum",
+      "problemName": "1572-matrix-diagonal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-diagonal-sum/",
+      "folderPath": "1572-matrix-diagonal-sum/",
+      "readmePath": "1572-matrix-diagonal-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1572-matrix-diagonal-sum.py",
+          "path": "1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.py",
+          "sha": "76e13058959fc3a96fa469a1c1a0145561d53336",
+          "lastSyncedAt": "2026-12-30T09:05:44.668Z"
         }
       ]
     }
