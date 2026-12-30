@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T09:02:43.439Z",
+  "updatedAt": "2026-12-30T09:02:52.766Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "0118-pascals-triangle/0118-pascals-triangle.java",
           "sha": "06d0ea9da91121d2323a0e196ea4ea02997e6062",
           "lastSyncedAt": "2026-12-30T08:39:50.031Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "120",
+      "title": "Triangle",
+      "slug": "triangle",
+      "problemName": "0120-triangle",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/triangle/",
+      "folderPath": "0120-triangle/",
+      "readmePath": "0120-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0120-triangle.py",
+          "path": "0120-triangle/0120-triangle.py",
+          "sha": "9acfa91048d08235331fb2a416f928a896643ffc",
+          "lastSyncedAt": "2026-12-30T09:02:52.766Z"
         }
       ]
     },
