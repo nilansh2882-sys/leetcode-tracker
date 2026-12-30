@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-30T09:02:16.877Z",
+  "updatedAt": "2026-12-30T09:03:10.747Z",
   "problems": [
     {
       "frontendId": "101",
@@ -24,6 +24,26 @@
           "path": "0101-symmetric-tree/0101-symmetric-tree.java",
           "sha": "1cd6b00c02fdfb5d9e615014061e73813a87d18c",
           "lastSyncedAt": "2026-12-30T08:41:15.917Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "108",
+      "title": "Convert Sorted Array to Binary Search Tree",
+      "slug": "convert-sorted-array-to-binary-search-tree",
+      "problemName": "0108-convert-sorted-array-to-binary-search-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/",
+      "folderPath": "0108-convert-sorted-array-to-binary-search-tree/",
+      "readmePath": "0108-convert-sorted-array-to-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0108-convert-sorted-array-to-binary-search-tree.py",
+          "path": "0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.py",
+          "sha": "2d6af55f5d869b05e7e9bb9bda5fdb63a30439ff",
+          "lastSyncedAt": "2026-12-30T09:03:10.747Z"
         }
       ]
     },
