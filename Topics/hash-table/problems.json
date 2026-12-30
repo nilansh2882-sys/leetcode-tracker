@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T08:56:40.593Z",
+  "updatedAt": "2026-12-30T08:57:21.351Z",
   "problems": [
     {
       "frontendId": "141",
@@ -284,6 +284,26 @@
           "path": "0914-x-of-a-kind-in-a-deck-of-cards/0914-x-of-a-kind-in-a-deck-of-cards.java",
           "sha": "3cba4cf3949d13394f90efe7ccab00059ea95a39",
           "lastSyncedAt": "2026-12-30T08:47:59.137Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1002",
+      "title": "Find Common Characters",
+      "slug": "find-common-characters",
+      "problemName": "1002-find-common-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-common-characters/",
+      "folderPath": "1002-find-common-characters/",
+      "readmePath": "1002-find-common-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1002-find-common-characters.java",
+          "path": "1002-find-common-characters/1002-find-common-characters.java",
+          "sha": "789f2c83892a082eb08198e12610504290e74c69",
+          "lastSyncedAt": "2026-12-30T08:57:21.351Z"
         }
       ]
     },
