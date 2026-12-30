@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:48:17.530Z",
+  "updatedAt": "2026-12-30T08:48:25.413Z",
   "problems": [
     {
       "frontendId": "7",
@@ -244,6 +244,26 @@
           "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.java",
           "sha": "3ee469aaa0a707c5c5b83f0c5ab9afa3cfe79ec2",
           "lastSyncedAt": "2026-12-30T08:41:48.132Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "883",
+      "title": "Projection Area of 3D Shapes",
+      "slug": "projection-area-of-3d-shapes",
+      "problemName": "0883-projection-area-of-3d-shapes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/projection-area-of-3d-shapes/",
+      "folderPath": "0883-projection-area-of-3d-shapes/",
+      "readmePath": "0883-projection-area-of-3d-shapes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0883-projection-area-of-3d-shapes.java",
+          "path": "0883-projection-area-of-3d-shapes/0883-projection-area-of-3d-shapes.java",
+          "sha": "b37c15b991746d37ebb873fce754a5e3d22a2e23",
+          "lastSyncedAt": "2026-12-30T08:48:25.413Z"
         }
       ]
     },
