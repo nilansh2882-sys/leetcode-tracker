@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:55:23.914Z",
+  "updatedAt": "2026-12-30T08:55:34.321Z",
   "problems": [
     {
       "frontendId": "7",
@@ -224,6 +224,26 @@
           "path": "0342-power-of-four/0342-power-of-four.java",
           "sha": "688fdd303d7cc1aeabc83241c123e2bba1e6db8a",
           "lastSyncedAt": "2026-12-30T08:43:55.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "367",
+      "title": "Valid Perfect Square",
+      "slug": "valid-perfect-square",
+      "problemName": "0367-valid-perfect-square",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-perfect-square/",
+      "folderPath": "0367-valid-perfect-square/",
+      "readmePath": "0367-valid-perfect-square/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0367-valid-perfect-square.java",
+          "path": "0367-valid-perfect-square/0367-valid-perfect-square.java",
+          "sha": "527052d1fce0c702f4d65f85e38382394fa6b19c",
+          "lastSyncedAt": "2026-12-30T08:55:34.321Z"
         }
       ]
     },
