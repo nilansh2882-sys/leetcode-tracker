@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:56:30.630Z",
+  "updatedAt": "2026-12-30T08:56:40.593Z",
   "problems": [
     {
       "frontendId": "7",
@@ -164,6 +164,26 @@
           "path": "0172-factorial-trailing-zeroes/0172-factorial-trailing-zeroes.java",
           "sha": "7383a1fa5fc88ad1ffc8148b5429b55413b2a883",
           "lastSyncedAt": "2026-12-30T08:38:55.564Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "problemName": "0202-happy-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+      "folderPath": "0202-happy-number/",
+      "readmePath": "0202-happy-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0202-happy-number.java",
+          "path": "0202-happy-number/0202-happy-number.java",
+          "sha": "417f6793880953e95d0f3f0930bb81ac6044cf48",
+          "lastSyncedAt": "2026-12-30T08:56:40.593Z"
         }
       ]
     },
