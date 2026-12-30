@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T08:41:54.231Z",
+  "updatedAt": "2026-12-30T08:43:47.610Z",
   "problems": [
+    {
+      "frontendId": "575",
+      "title": "Distribute Candies",
+      "slug": "distribute-candies",
+      "problemName": "0575-distribute-candies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/distribute-candies/",
+      "folderPath": "0575-distribute-candies/",
+      "readmePath": "0575-distribute-candies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0575-distribute-candies.java",
+          "path": "0575-distribute-candies/0575-distribute-candies.java",
+          "sha": "cd0f2473e3d9286dced29579b4118e192918d2fd",
+          "lastSyncedAt": "2026-12-30T08:43:47.610Z"
+        }
+      ]
+    },
     {
       "frontendId": "1015",
       "title": "Smallest Integer Divisible by K",
