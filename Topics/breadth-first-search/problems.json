@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-30T08:44:51.700Z",
+  "updatedAt": "2026-12-30T09:02:16.877Z",
   "problems": [
     {
       "frontendId": "101",
@@ -64,6 +64,26 @@
           "path": "0404-sum-of-left-leaves/0404-sum-of-left-leaves.java",
           "sha": "6c5d77200f7a3415c0067367206e22767ceceda9",
           "lastSyncedAt": "2026-12-30T08:43:17.201Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1161",
+      "title": "Maximum Level Sum of a Binary Tree",
+      "slug": "maximum-level-sum-of-a-binary-tree",
+      "problemName": "1161-maximum-level-sum-of-a-binary-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/",
+      "folderPath": "1161-maximum-level-sum-of-a-binary-tree/",
+      "readmePath": "1161-maximum-level-sum-of-a-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1161-maximum-level-sum-of-a-binary-tree.py",
+          "path": "1161-maximum-level-sum-of-a-binary-tree/1161-maximum-level-sum-of-a-binary-tree.py",
+          "sha": "af43a71680eb80c60ff8ec7e2ea18736c347757b",
+          "lastSyncedAt": "2026-12-30T09:02:16.877Z"
         }
       ]
     }
