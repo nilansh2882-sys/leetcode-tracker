@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T09:02:01.108Z",
+  "updatedAt": "2026-12-30T09:03:55.841Z",
   "problems": [
     {
       "frontendId": "3",
@@ -104,6 +104,26 @@
           "path": "0043-multiply-strings/0043-multiply-strings.java",
           "sha": "eb841204712127449002f9bda3b783cdcbd56f01",
           "lastSyncedAt": "2026-12-30T08:44:18.851Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "68",
+      "title": "Text Justification",
+      "slug": "text-justification",
+      "problemName": "0068-text-justification",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/text-justification/",
+      "folderPath": "0068-text-justification/",
+      "readmePath": "0068-text-justification/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0068-text-justification.py",
+          "path": "0068-text-justification/0068-text-justification.py",
+          "sha": "f400c08b20a45d3dc007f4e5d34f540b34573e91",
+          "lastSyncedAt": "2026-12-30T09:03:55.841Z"
         }
       ]
     },
