@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "recursion",
+    "name": "Recursion",
+    "tagId": "31"
+  },
+  "updatedAt": "2026-12-30T08:40:12.070Z",
+  "problems": [
+    {
+      "frontendId": "60",
+      "title": "Permutation Sequence",
+      "slug": "permutation-sequence",
+      "problemName": "0060-permutation-sequence",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-sequence/",
+      "folderPath": "0060-permutation-sequence/",
+      "readmePath": "0060-permutation-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0060-permutation-sequence.java",
+          "path": "0060-permutation-sequence/0060-permutation-sequence.java",
+          "sha": "c17db01ffe124bb026743e5c2d15b3346b99cc0e",
+          "lastSyncedAt": "2026-12-30T08:40:12.070Z"
+        }
+      ]
+    }
+  ]
+}
