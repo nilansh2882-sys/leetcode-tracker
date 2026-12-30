@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T08:49:19.511Z",
+  "updatedAt": "2026-12-30T08:49:25.855Z",
   "problems": [
     {
       "frontendId": "43",
@@ -64,6 +64,26 @@
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.java",
           "sha": "134b7b56a07dd05ebaf2f6a889e0984b8b8270f2",
           "lastSyncedAt": "2026-12-30T08:49:03.451Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "415",
+      "title": "Add Strings",
+      "slug": "add-strings",
+      "problemName": "0415-add-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-strings/",
+      "folderPath": "0415-add-strings/",
+      "readmePath": "0415-add-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0415-add-strings.java",
+          "path": "0415-add-strings/0415-add-strings.java",
+          "sha": "717e8b20341c82be0813d9d92dc399ce6ea8ee99",
+          "lastSyncedAt": "2026-12-30T08:49:25.855Z"
         }
       ]
     },
