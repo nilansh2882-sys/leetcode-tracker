@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:48:52.312Z",
+  "updatedAt": "2026-12-30T08:49:11.889Z",
   "problems": [
     {
       "frontendId": "118",
@@ -424,6 +424,26 @@
           "path": "1502-can-make-arithmetic-progression-from-sequence/1502-can-make-arithmetic-progression-from-sequence.java",
           "sha": "5c0ad963bcdb14ae89d695f4906ad9ab1f1118c9",
           "lastSyncedAt": "2026-12-30T08:42:30.713Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1528",
+      "title": "Shuffle String",
+      "slug": "shuffle-string",
+      "problemName": "1528-shuffle-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shuffle-string/",
+      "folderPath": "1528-shuffle-string/",
+      "readmePath": "1528-shuffle-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1528-shuffle-string.java",
+          "path": "1528-shuffle-string/1528-shuffle-string.java",
+          "sha": "f65bbceb432cb6d841f0ed405f6ff701fce2669d",
+          "lastSyncedAt": "2026-12-30T08:49:11.889Z"
         }
       ]
     },
