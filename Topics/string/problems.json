@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T09:04:06.616Z",
+  "updatedAt": "2026-12-30T09:04:20.651Z",
   "problems": [
     {
       "frontendId": "3",
@@ -104,6 +104,26 @@
           "path": "0043-multiply-strings/0043-multiply-strings.java",
           "sha": "eb841204712127449002f9bda3b783cdcbd56f01",
           "lastSyncedAt": "2026-12-30T08:44:18.851Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "58",
+      "title": "Length of Last Word",
+      "slug": "length-of-last-word",
+      "problemName": "0058-length-of-last-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/length-of-last-word/",
+      "folderPath": "0058-length-of-last-word/",
+      "readmePath": "0058-length-of-last-word/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0058-length-of-last-word.py",
+          "path": "0058-length-of-last-word/0058-length-of-last-word.py",
+          "sha": "6effdba7303f945356ae997b54288605db920d51",
+          "lastSyncedAt": "2026-12-30T09:04:20.651Z"
         }
       ]
     },
