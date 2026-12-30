@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:42:38.715Z",
+  "updatedAt": "2026-12-30T08:43:02.446Z",
   "problems": [
     {
       "frontendId": "118",
@@ -64,6 +64,26 @@
           "path": "0605-can-place-flowers/0605-can-place-flowers.java",
           "sha": "4de0a830f62c6328eb332a9156fa194da0e0e7b9",
           "lastSyncedAt": "2026-12-30T08:42:38.715Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1431",
+      "title": "Kids With the Greatest Number of Candies",
+      "slug": "kids-with-the-greatest-number-of-candies",
+      "problemName": "1431-kids-with-the-greatest-number-of-candies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/",
+      "folderPath": "1431-kids-with-the-greatest-number-of-candies/",
+      "readmePath": "1431-kids-with-the-greatest-number-of-candies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1431-kids-with-the-greatest-number-of-candies.java",
+          "path": "1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.java",
+          "sha": "4e41c462b735149764e87cc0a5a0b86d6613df81",
+          "lastSyncedAt": "2026-12-30T08:43:02.446Z"
         }
       ]
     },
