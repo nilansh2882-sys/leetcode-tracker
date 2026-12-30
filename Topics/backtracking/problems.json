@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-30T08:39:30.507Z",
+  "updatedAt": "2026-12-30T08:44:08.171Z",
   "problems": [
     {
       "frontendId": "77",
@@ -24,6 +24,26 @@
           "path": "0077-combinations/0077-combinations.java",
           "sha": "e02ce5252f26e1fd37c8086033dd641f0cfd0aae",
           "lastSyncedAt": "2026-12-30T08:39:30.507Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "89",
+      "title": "Gray Code",
+      "slug": "gray-code",
+      "problemName": "0089-gray-code",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/gray-code/",
+      "folderPath": "0089-gray-code/",
+      "readmePath": "0089-gray-code/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0089-gray-code.java",
+          "path": "0089-gray-code/0089-gray-code.java",
+          "sha": "5f4ed5ccbf16fbfd5096e27dab16cab82fccdb60",
+          "lastSyncedAt": "2026-12-30T08:44:08.171Z"
         }
       ]
     }
