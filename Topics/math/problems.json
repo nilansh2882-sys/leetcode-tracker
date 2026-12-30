@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:45:28.023Z",
+  "updatedAt": "2026-12-30T08:47:59.137Z",
   "problems": [
     {
       "frontendId": "7",
@@ -244,6 +244,26 @@
           "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.java",
           "sha": "3ee469aaa0a707c5c5b83f0c5ab9afa3cfe79ec2",
           "lastSyncedAt": "2026-12-30T08:41:48.132Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "914",
+      "title": "X of a Kind in a Deck of Cards",
+      "slug": "x-of-a-kind-in-a-deck-of-cards",
+      "problemName": "0914-x-of-a-kind-in-a-deck-of-cards",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/x-of-a-kind-in-a-deck-of-cards/",
+      "folderPath": "0914-x-of-a-kind-in-a-deck-of-cards/",
+      "readmePath": "0914-x-of-a-kind-in-a-deck-of-cards/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0914-x-of-a-kind-in-a-deck-of-cards.java",
+          "path": "0914-x-of-a-kind-in-a-deck-of-cards/0914-x-of-a-kind-in-a-deck-of-cards.java",
+          "sha": "3cba4cf3949d13394f90efe7ccab00059ea95a39",
+          "lastSyncedAt": "2026-12-30T08:47:59.137Z"
         }
       ]
     },
