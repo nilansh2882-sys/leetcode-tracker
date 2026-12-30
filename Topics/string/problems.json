@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T09:00:31.798Z",
+  "updatedAt": "2026-12-30T09:00:45.281Z",
   "problems": [
     {
       "frontendId": "3",
@@ -244,6 +244,26 @@
           "path": "0415-add-strings/0415-add-strings.java",
           "sha": "717e8b20341c82be0813d9d92dc399ce6ea8ee99",
           "lastSyncedAt": "2026-12-30T08:49:25.855Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "482",
+      "title": "License Key Formatting",
+      "slug": "license-key-formatting",
+      "problemName": "0482-license-key-formatting",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/license-key-formatting/",
+      "folderPath": "0482-license-key-formatting/",
+      "readmePath": "0482-license-key-formatting/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0482-license-key-formatting.py",
+          "path": "0482-license-key-formatting/0482-license-key-formatting.py",
+          "sha": "6744fb4f8db147e4fc2d84ae3865943010439afd",
+          "lastSyncedAt": "2026-12-30T09:00:45.281Z"
         }
       ]
     },
