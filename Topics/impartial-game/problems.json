@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "impartial-game",
+    "name": "Impartial Game",
+    "tagId": "122083"
+  },
+  "updatedAt": "2026-12-30T08:55:54.234Z",
+  "problems": [
+    {
+      "frontendId": "292",
+      "title": "Nim Game",
+      "slug": "nim-game",
+      "problemName": "0292-nim-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/nim-game/",
+      "folderPath": "0292-nim-game/",
+      "readmePath": "0292-nim-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0292-nim-game.java",
+          "path": "0292-nim-game/0292-nim-game.java",
+          "sha": "64798fe643d119f4cb0fd49073c8df4628109f02",
+          "lastSyncedAt": "2026-12-30T08:55:54.234Z"
+        }
+      ]
+    }
+  ]
+}
