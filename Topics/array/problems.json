@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T09:00:23.248Z",
+  "updatedAt": "2026-12-30T09:00:58.306Z",
   "problems": [
     {
       "frontendId": "1",
@@ -944,6 +944,26 @@
           "path": "3727-maximum-alternating-sum-of-squares/3727-maximum-alternating-sum-of-squares.java",
           "sha": "c72786f20f13c72851ae718d09e7fed15bcc33d2",
           "lastSyncedAt": "2026-12-30T08:57:43.340Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3818",
+      "title": "Minimum Prefix Removal to Make Array Strictly Increasing",
+      "slug": "minimum-prefix-removal-to-make-array-strictly-increasing",
+      "problemName": "3818-minimum-prefix-removal-to-make-array-strictly-increasing",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-prefix-removal-to-make-array-strictly-increasing/",
+      "folderPath": "3818-minimum-prefix-removal-to-make-array-strictly-increasing/",
+      "readmePath": "3818-minimum-prefix-removal-to-make-array-strictly-increasing/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3818-minimum-prefix-removal-to-make-array-strictly-increasing.py",
+          "path": "3818-minimum-prefix-removal-to-make-array-strictly-increasing/3818-minimum-prefix-removal-to-make-array-strictly-increasing.py",
+          "sha": "4874583087e894c204d3fdba9f7d88d98bb7128d",
+          "lastSyncedAt": "2026-12-30T09:00:58.306Z"
         }
       ]
     },
