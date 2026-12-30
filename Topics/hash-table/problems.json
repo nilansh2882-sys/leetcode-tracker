@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T09:01:49.248Z",
+  "updatedAt": "2026-12-30T09:02:01.108Z",
   "problems": [
     {
       "frontendId": "1",
@@ -624,6 +624,26 @@
           "path": "3551-minimum-swaps-to-sort-by-digit-sum/3551-minimum-swaps-to-sort-by-digit-sum.java",
           "sha": "44e1e4749cd2e49bfc7ce6a2140f541795a22b5a",
           "lastSyncedAt": "2026-12-30T08:53:57.604Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3784",
+      "title": "Minimum Deletion Cost to Make All Characters Equal",
+      "slug": "minimum-deletion-cost-to-make-all-characters-equal",
+      "problemName": "3784-minimum-deletion-cost-to-make-all-characters-equal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletion-cost-to-make-all-characters-equal/",
+      "folderPath": "3784-minimum-deletion-cost-to-make-all-characters-equal/",
+      "readmePath": "3784-minimum-deletion-cost-to-make-all-characters-equal/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3784-minimum-deletion-cost-to-make-all-characters-equal.py",
+          "path": "3784-minimum-deletion-cost-to-make-all-characters-equal/3784-minimum-deletion-cost-to-make-all-characters-equal.py",
+          "sha": "e2216454f9b96624b7cbf224f2d9d1c3099112e8",
+          "lastSyncedAt": "2026-12-30T09:02:01.108Z"
         }
       ]
     },
