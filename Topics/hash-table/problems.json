@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T08:46:19.024Z",
+  "updatedAt": "2026-12-30T08:46:58.601Z",
   "problems": [
     {
       "frontendId": "575",
@@ -24,6 +24,26 @@
           "path": "0575-distribute-candies/0575-distribute-candies.java",
           "sha": "cd0f2473e3d9286dced29579b4118e192918d2fd",
           "lastSyncedAt": "2026-12-30T08:43:47.610Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "888",
+      "title": "Fair Candy Swap",
+      "slug": "fair-candy-swap",
+      "problemName": "0888-fair-candy-swap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fair-candy-swap/",
+      "folderPath": "0888-fair-candy-swap/",
+      "readmePath": "0888-fair-candy-swap/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0888-fair-candy-swap.java",
+          "path": "0888-fair-candy-swap/0888-fair-candy-swap.java",
+          "sha": "e913a91cfad278f92021a0907fcb29b737804109",
+          "lastSyncedAt": "2026-12-30T08:46:58.601Z"
         }
       ]
     },
