@@ -5,8 +5,28 @@
     "name": "Memoization",
     "tagId": "33"
   },
-  "updatedAt": "2026-12-30T08:53:02.134Z",
+  "updatedAt": "2026-12-30T08:58:54.320Z",
   "problems": [
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "0509-fibonacci-number/",
+      "readmePath": "0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0509-fibonacci-number.cpp",
+          "path": "0509-fibonacci-number/0509-fibonacci-number.cpp",
+          "sha": "279f4381b13601f1ea12acf90cfe6f9b5a1a8e1b",
+          "lastSyncedAt": "2026-12-30T08:58:54.320Z"
+        }
+      ]
+    },
     {
       "frontendId": "1569",
       "title": "Number of Ways to Reorder Array to Get Same BST",
