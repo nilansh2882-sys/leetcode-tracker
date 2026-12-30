@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:46:58.601Z",
+  "updatedAt": "2026-12-30T08:47:12.844Z",
   "problems": [
     {
       "frontendId": "118",
@@ -104,6 +104,26 @@
           "path": "0605-can-place-flowers/0605-can-place-flowers.java",
           "sha": "4de0a830f62c6328eb332a9156fa194da0e0e7b9",
           "lastSyncedAt": "2026-12-30T08:42:38.715Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0704-binary-search.java",
+          "path": "0704-binary-search/0704-binary-search.java",
+          "sha": "35c46bb5cdd8d0cf200c6afbb5431a323309ece0",
+          "lastSyncedAt": "2026-12-30T08:47:12.844Z"
         }
       ]
     },
