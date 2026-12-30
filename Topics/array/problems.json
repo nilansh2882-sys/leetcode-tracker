@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:43:47.610Z",
+  "updatedAt": "2026-12-30T08:45:28.023Z",
   "problems": [
     {
       "frontendId": "118",
@@ -104,6 +104,26 @@
           "path": "0605-can-place-flowers/0605-can-place-flowers.java",
           "sha": "4de0a830f62c6328eb332a9156fa194da0e0e7b9",
           "lastSyncedAt": "2026-12-30T08:42:38.715Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "976",
+      "title": "Largest Perimeter Triangle",
+      "slug": "largest-perimeter-triangle",
+      "problemName": "0976-largest-perimeter-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-perimeter-triangle/",
+      "folderPath": "0976-largest-perimeter-triangle/",
+      "readmePath": "0976-largest-perimeter-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0976-largest-perimeter-triangle.java",
+          "path": "0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.java",
+          "sha": "ca768e889fa744f842a489cf3f861e6272dfc8d8",
+          "lastSyncedAt": "2026-12-30T08:45:28.023Z"
         }
       ]
     },
