@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-30T08:50:14.513Z",
+  "updatedAt": "2026-12-30T08:50:54.903Z",
   "problems": [
     {
       "frontendId": "303",
@@ -24,6 +24,26 @@
           "path": "0303-range-sum-query-immutable/0303-range-sum-query-immutable.java",
           "sha": "b2118424ad591ce6a7b2d8a15fafe539d41fd6fe",
           "lastSyncedAt": "2026-12-30T08:50:14.513Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0705-design-hashset.java",
+          "path": "0705-design-hashset/0705-design-hashset.java",
+          "sha": "c79aaa3c0f37e91810ca3f81fbb7664179d12b5f",
+          "lastSyncedAt": "2026-12-30T08:50:54.903Z"
         }
       ]
     },
