@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T08:47:59.137Z",
+  "updatedAt": "2026-12-30T08:49:03.451Z",
   "problems": [
+    {
+      "frontendId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "problemName": "0205-isomorphic-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+      "folderPath": "0205-isomorphic-strings/",
+      "readmePath": "0205-isomorphic-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0205-isomorphic-strings.java",
+          "path": "0205-isomorphic-strings/0205-isomorphic-strings.java",
+          "sha": "134b7b56a07dd05ebaf2f6a889e0984b8b8270f2",
+          "lastSyncedAt": "2026-12-30T08:49:03.451Z"
+        }
+      ]
+    },
     {
       "frontendId": "350",
       "title": "Intersection of Two Arrays II",
