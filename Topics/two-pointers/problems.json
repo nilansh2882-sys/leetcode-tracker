@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-30T08:59:45.779Z",
+  "updatedAt": "2026-12-30T09:00:05.670Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "0015-3sum/0015-3sum.java",
           "sha": "5a7fab3e097c2f969bff09f4c0df0b593fc23890",
           "lastSyncedAt": "2026-12-30T08:47:24.279Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "19",
+      "title": "Remove Nth Node From End of List",
+      "slug": "remove-nth-node-from-end-of-list",
+      "problemName": "0019-remove-nth-node-from-end-of-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "folderPath": "0019-remove-nth-node-from-end-of-list/",
+      "readmePath": "0019-remove-nth-node-from-end-of-list/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0019-remove-nth-node-from-end-of-list.c",
+          "path": "0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.c",
+          "sha": "ea8893cfc0ac66bd20c6b05b29583be7822c7411",
+          "lastSyncedAt": "2026-12-30T09:00:05.670Z"
         }
       ]
     },
