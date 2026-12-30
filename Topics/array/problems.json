@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:50:26.647Z",
+  "updatedAt": "2026-12-30T08:50:32.856Z",
   "problems": [
     {
       "frontendId": "118",
@@ -44,6 +44,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "71fe17c926a84c9d52a89e96468972a51892defc",
           "lastSyncedAt": "2026-12-30T08:39:03.184Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "0219-contains-duplicate-ii/",
+      "readmePath": "0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0219-contains-duplicate-ii.java",
+          "path": "0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
+          "sha": "eec7a8862b2a084b2aaa77b96f65fc79468ba6e4",
+          "lastSyncedAt": "2026-12-30T08:50:32.856Z"
         }
       ]
     },
