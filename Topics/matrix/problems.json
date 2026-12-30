@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-30T08:46:42.491Z",
+  "updatedAt": "2026-12-30T08:48:25.413Z",
   "problems": [
+    {
+      "frontendId": "883",
+      "title": "Projection Area of 3D Shapes",
+      "slug": "projection-area-of-3d-shapes",
+      "problemName": "0883-projection-area-of-3d-shapes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/projection-area-of-3d-shapes/",
+      "folderPath": "0883-projection-area-of-3d-shapes/",
+      "readmePath": "0883-projection-area-of-3d-shapes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0883-projection-area-of-3d-shapes.java",
+          "path": "0883-projection-area-of-3d-shapes/0883-projection-area-of-3d-shapes.java",
+          "sha": "b37c15b991746d37ebb873fce754a5e3d22a2e23",
+          "lastSyncedAt": "2026-12-30T08:48:25.413Z"
+        }
+      ]
+    },
     {
       "frontendId": "1337",
       "title": "The K Weakest Rows in a Matrix",
