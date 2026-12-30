@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:48:17.530Z",
+  "updatedAt": "2026-12-30T08:48:25.413Z",
   "problems": [
     {
       "frontendId": "118",
@@ -164,6 +164,26 @@
           "path": "0744-find-smallest-letter-greater-than-target/0744-find-smallest-letter-greater-than-target.java",
           "sha": "95d469a838a04905d480051be7d733bff9221dde",
           "lastSyncedAt": "2026-12-30T08:46:34.486Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "883",
+      "title": "Projection Area of 3D Shapes",
+      "slug": "projection-area-of-3d-shapes",
+      "problemName": "0883-projection-area-of-3d-shapes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/projection-area-of-3d-shapes/",
+      "folderPath": "0883-projection-area-of-3d-shapes/",
+      "readmePath": "0883-projection-area-of-3d-shapes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0883-projection-area-of-3d-shapes.java",
+          "path": "0883-projection-area-of-3d-shapes/0883-projection-area-of-3d-shapes.java",
+          "sha": "b37c15b991746d37ebb873fce754a5e3d22a2e23",
+          "lastSyncedAt": "2026-12-30T08:48:25.413Z"
         }
       ]
     },
