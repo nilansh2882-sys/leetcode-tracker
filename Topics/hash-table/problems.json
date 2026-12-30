@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T08:59:34.324Z",
+  "updatedAt": "2026-12-30T09:00:31.798Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
           "sha": "cda602ee45973ea8342c776dcff1861700db0d11",
           "lastSyncedAt": "2026-12-30T08:59:34.324Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "problemName": "0013-roman-to-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+      "folderPath": "0013-roman-to-integer/",
+      "readmePath": "0013-roman-to-integer/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0013-roman-to-integer.c",
+          "path": "0013-roman-to-integer/0013-roman-to-integer.c",
+          "sha": "bbc5bcb19ad241ab363fa36119c9d65efc72bd1b",
+          "lastSyncedAt": "2026-12-30T09:00:31.798Z"
         }
       ]
     },
