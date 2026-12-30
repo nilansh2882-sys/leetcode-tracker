@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T09:02:33.318Z",
+  "updatedAt": "2026-12-30T09:02:43.439Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "0027-remove-element/0027-remove-element.py",
           "sha": "88d0fe48fc62f1250015b09dcb742d281beebd11",
           "lastSyncedAt": "2026-12-30T09:00:14.069Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "0066-plus-one/",
+      "readmePath": "0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0066-plus-one.py",
+          "path": "0066-plus-one/0066-plus-one.py",
+          "sha": "4ac80e8a7155c66e6b8a80878cd2d835bf50ca49",
+          "lastSyncedAt": "2026-12-30T09:02:43.439Z"
         }
       ]
     },
