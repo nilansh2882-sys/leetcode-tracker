@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:42:05.825Z",
+  "updatedAt": "2026-12-30T08:42:11.103Z",
   "problems": [
+    {
+      "frontendId": "7",
+      "title": "Reverse Integer",
+      "slug": "reverse-integer",
+      "problemName": "0007-reverse-integer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-integer/",
+      "folderPath": "0007-reverse-integer/",
+      "readmePath": "0007-reverse-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0007-reverse-integer.java",
+          "path": "0007-reverse-integer/0007-reverse-integer.java",
+          "sha": "73a0507636bba2ea1ed85ce18da63bdd183cd2ef",
+          "lastSyncedAt": "2026-12-30T08:42:11.103Z"
+        }
+      ]
+    },
     {
       "frontendId": "60",
       "title": "Permutation Sequence",
