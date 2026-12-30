@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-30T08:42:30.713Z",
+  "updatedAt": "2026-12-30T08:43:30.181Z",
   "problems": [
+    {
+      "frontendId": "414",
+      "title": "Third Maximum Number",
+      "slug": "third-maximum-number",
+      "problemName": "0414-third-maximum-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/third-maximum-number/",
+      "folderPath": "0414-third-maximum-number/",
+      "readmePath": "0414-third-maximum-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0414-third-maximum-number.java",
+          "path": "0414-third-maximum-number/0414-third-maximum-number.java",
+          "sha": "e5b81bb531787683acb4108e2ec9461ef3319508",
+          "lastSyncedAt": "2026-12-30T08:43:30.181Z"
+        }
+      ]
+    },
     {
       "frontendId": "1502",
       "title": "Can Make Arithmetic Progression From Sequence",
