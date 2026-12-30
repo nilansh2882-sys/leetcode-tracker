@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T08:59:59.698Z",
+  "updatedAt": "2026-12-30T09:00:31.798Z",
   "problems": [
     {
       "frontendId": "3",
@@ -64,6 +64,26 @@
           "path": "0008-string-to-integer-atoi/0008-string-to-integer-atoi.py",
           "sha": "9f28c4f27ea0eb25d9249cec9ef7d2f1e03bbc9b",
           "lastSyncedAt": "2026-12-30T08:59:28.612Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "problemName": "0013-roman-to-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+      "folderPath": "0013-roman-to-integer/",
+      "readmePath": "0013-roman-to-integer/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0013-roman-to-integer.c",
+          "path": "0013-roman-to-integer/0013-roman-to-integer.c",
+          "sha": "bbc5bcb19ad241ab363fa36119c9d65efc72bd1b",
+          "lastSyncedAt": "2026-12-30T09:00:31.798Z"
         }
       ]
     },
