@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T08:50:47.797Z",
+  "updatedAt": "2026-12-30T08:51:55.661Z",
   "problems": [
     {
       "frontendId": "43",
@@ -124,6 +124,26 @@
           "path": "0500-keyboard-row/0500-keyboard-row.java",
           "sha": "ba5087c5e0c99d2791681f5736f529ef85352236",
           "lastSyncedAt": "2026-12-30T08:49:46.080Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "599",
+      "title": "Minimum Index Sum of Two Lists",
+      "slug": "minimum-index-sum-of-two-lists",
+      "problemName": "0599-minimum-index-sum-of-two-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-index-sum-of-two-lists/",
+      "folderPath": "0599-minimum-index-sum-of-two-lists/",
+      "readmePath": "0599-minimum-index-sum-of-two-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0599-minimum-index-sum-of-two-lists.java",
+          "path": "0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.java",
+          "sha": "2829f667533b354ab623fab915380aa1d96bb8ab",
+          "lastSyncedAt": "2026-12-30T08:51:55.661Z"
         }
       ]
     },
