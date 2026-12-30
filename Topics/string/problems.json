@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T08:59:22.653Z",
+  "updatedAt": "2026-12-30T08:59:28.612Z",
   "problems": [
+    {
+      "frontendId": "8",
+      "title": "String to Integer (atoi)",
+      "slug": "string-to-integer-atoi",
+      "problemName": "0008-string-to-integer-atoi",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-to-integer-atoi/",
+      "folderPath": "0008-string-to-integer-atoi/",
+      "readmePath": "0008-string-to-integer-atoi/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0008-string-to-integer-atoi.py",
+          "path": "0008-string-to-integer-atoi/0008-string-to-integer-atoi.py",
+          "sha": "9f28c4f27ea0eb25d9249cec9ef7d2f1e03bbc9b",
+          "lastSyncedAt": "2026-12-30T08:59:28.612Z"
+        }
+      ]
+    },
     {
       "frontendId": "43",
       "title": "Multiply Strings",
