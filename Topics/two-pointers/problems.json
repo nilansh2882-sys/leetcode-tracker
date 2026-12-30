@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-30T09:03:26.593Z",
+  "updatedAt": "2026-12-30T09:03:38.180Z",
   "problems": [
     {
       "frontendId": "11",
@@ -104,6 +104,26 @@
           "path": "0027-remove-element/0027-remove-element.py",
           "sha": "88d0fe48fc62f1250015b09dcb742d281beebd11",
           "lastSyncedAt": "2026-12-30T09:00:14.069Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "0088-merge-sorted-array/",
+      "readmePath": "0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0088-merge-sorted-array.py",
+          "path": "0088-merge-sorted-array/0088-merge-sorted-array.py",
+          "sha": "cdeaa61c9631defbcaf51b709aba5fcb84b0b1de",
+          "lastSyncedAt": "2026-12-30T09:03:38.180Z"
         }
       ]
     },
