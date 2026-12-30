@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-30T08:45:53.765Z",
+  "updatedAt": "2026-12-30T08:46:19.024Z",
   "problems": [
+    {
+      "frontendId": "1346",
+      "title": "Check If N and Its Double Exist",
+      "slug": "check-if-n-and-its-double-exist",
+      "problemName": "1346-check-if-n-and-its-double-exist",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-n-and-its-double-exist/",
+      "folderPath": "1346-check-if-n-and-its-double-exist/",
+      "readmePath": "1346-check-if-n-and-its-double-exist/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1346-check-if-n-and-its-double-exist.java",
+          "path": "1346-check-if-n-and-its-double-exist/1346-check-if-n-and-its-double-exist.java",
+          "sha": "318bc4c527b0e7ceb60e7f3c99778ab908a26a7b",
+          "lastSyncedAt": "2026-12-30T08:46:19.024Z"
+        }
+      ]
+    },
     {
       "frontendId": "1385",
       "title": "Find the Distance Value Between Two Arrays",
