@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:43:30.181Z",
+  "updatedAt": "2026-12-30T08:43:38.484Z",
   "problems": [
     {
       "frontendId": "118",
@@ -124,6 +124,26 @@
           "path": "1502-can-make-arithmetic-progression-from-sequence/1502-can-make-arithmetic-progression-from-sequence.java",
           "sha": "5c0ad963bcdb14ae89d695f4906ad9ab1f1118c9",
           "lastSyncedAt": "2026-12-30T08:42:30.713Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1652",
+      "title": "Defuse the Bomb",
+      "slug": "defuse-the-bomb",
+      "problemName": "1652-defuse-the-bomb",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/defuse-the-bomb/",
+      "folderPath": "1652-defuse-the-bomb/",
+      "readmePath": "1652-defuse-the-bomb/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1652-defuse-the-bomb.java",
+          "path": "1652-defuse-the-bomb/1652-defuse-the-bomb.java",
+          "sha": "195210178867d6c28c6a064265d01f216fcaa331",
+          "lastSyncedAt": "2026-12-30T08:43:38.484Z"
         }
       ]
     },
