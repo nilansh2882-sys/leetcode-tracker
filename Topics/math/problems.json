@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:56:19.196Z",
+  "updatedAt": "2026-12-30T08:56:30.630Z",
   "problems": [
     {
       "frontendId": "7",
@@ -184,6 +184,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "71fe17c926a84c9d52a89e96468972a51892defc",
           "lastSyncedAt": "2026-12-30T08:39:03.184Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "0231-power-of-two/",
+      "readmePath": "0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0231-power-of-two.java",
+          "path": "0231-power-of-two/0231-power-of-two.java",
+          "sha": "4da44958d90a465a7ad581be603885a2df9601a0",
+          "lastSyncedAt": "2026-12-30T08:56:30.630Z"
         }
       ]
     },
