@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-30T08:41:34.704Z",
+  "updatedAt": "2026-12-30T08:44:18.851Z",
   "problems": [
+    {
+      "frontendId": "43",
+      "title": "Multiply Strings",
+      "slug": "multiply-strings",
+      "problemName": "0043-multiply-strings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/multiply-strings/",
+      "folderPath": "0043-multiply-strings/",
+      "readmePath": "0043-multiply-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0043-multiply-strings.java",
+          "path": "0043-multiply-strings/0043-multiply-strings.java",
+          "sha": "eb841204712127449002f9bda3b783cdcbd56f01",
+          "lastSyncedAt": "2026-12-30T08:44:18.851Z"
+        }
+      ]
+    },
     {
       "frontendId": "2043",
       "title": "Simple Bank System",
