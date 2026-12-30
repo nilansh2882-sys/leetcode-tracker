@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prefix-sum",
+    "name": "Prefix Sum",
+    "tagId": "61068"
+  },
+  "updatedAt": "2026-12-30T08:42:21.654Z",
+  "problems": [
+    {
+      "frontendId": "2485",
+      "title": "Find the Pivot Integer",
+      "slug": "find-the-pivot-integer",
+      "problemName": "2485-find-the-pivot-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-pivot-integer/",
+      "folderPath": "2485-find-the-pivot-integer/",
+      "readmePath": "2485-find-the-pivot-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2485-find-the-pivot-integer.java",
+          "path": "2485-find-the-pivot-integer/2485-find-the-pivot-integer.java",
+          "sha": "45c2baac90b5eefae1bebe5a1137686536de8b4d",
+          "lastSyncedAt": "2026-12-30T08:42:21.654Z"
+        }
+      ]
+    }
+  ]
+}
