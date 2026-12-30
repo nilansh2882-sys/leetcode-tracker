@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-30T08:40:52.523Z",
+  "updatedAt": "2026-12-30T08:41:34.704Z",
   "problems": [
+    {
+      "frontendId": "2043",
+      "title": "Simple Bank System",
+      "slug": "simple-bank-system",
+      "problemName": "2043-simple-bank-system",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/simple-bank-system/",
+      "folderPath": "2043-simple-bank-system/",
+      "readmePath": "2043-simple-bank-system/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2043-simple-bank-system.java",
+          "path": "2043-simple-bank-system/2043-simple-bank-system.java",
+          "sha": "ea9b9853b14ecf4a33dd3ca38bc41cb2181556c2",
+          "lastSyncedAt": "2026-12-30T08:41:34.704Z"
+        }
+      ]
+    },
     {
       "frontendId": "3842",
       "title": "Toggle Light Bulbs",
