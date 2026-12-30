@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-30T08:56:19.196Z",
+  "updatedAt": "2026-12-30T09:03:26.593Z",
   "problems": [
     {
       "frontendId": "43",
@@ -104,6 +104,26 @@
           "path": "2043-simple-bank-system/2043-simple-bank-system.java",
           "sha": "ea9b9853b14ecf4a33dd3ca38bc41cb2181556c2",
           "lastSyncedAt": "2026-12-30T08:41:34.704Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2161",
+      "title": "Partition Array According to Given Pivot",
+      "slug": "partition-array-according-to-given-pivot",
+      "problemName": "2161-partition-array-according-to-given-pivot",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-array-according-to-given-pivot/",
+      "folderPath": "2161-partition-array-according-to-given-pivot/",
+      "readmePath": "2161-partition-array-according-to-given-pivot/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2161-partition-array-according-to-given-pivot.py",
+          "path": "2161-partition-array-according-to-given-pivot/2161-partition-array-according-to-given-pivot.py",
+          "sha": "9714a7ec51143a59243cf95a89d5ff91c8f76226",
+          "lastSyncedAt": "2026-12-30T09:03:26.593Z"
         }
       ]
     },
