@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T08:49:25.855Z",
+  "updatedAt": "2026-12-30T08:49:36.396Z",
   "problems": [
     {
       "frontendId": "43",
@@ -64,6 +64,26 @@
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.java",
           "sha": "134b7b56a07dd05ebaf2f6a889e0984b8b8270f2",
           "lastSyncedAt": "2026-12-30T08:49:03.451Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "problemName": "0383-ransom-note",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ransom-note/",
+      "folderPath": "0383-ransom-note/",
+      "readmePath": "0383-ransom-note/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0383-ransom-note.java",
+          "path": "0383-ransom-note/0383-ransom-note.java",
+          "sha": "07cbd49f30797346fb5a588841d88bc607168f31",
+          "lastSyncedAt": "2026-12-30T08:49:36.396Z"
         }
       ]
     },
