@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:44:37.803Z",
+  "updatedAt": "2026-12-30T08:45:05.375Z",
   "problems": [
     {
       "frontendId": "7",
@@ -284,6 +284,26 @@
           "path": "1071-greatest-common-divisor-of-strings/1071-greatest-common-divisor-of-strings.java",
           "sha": "e7774164d5fb84a1d1cb3656283ed3b692e2fab9",
           "lastSyncedAt": "2026-12-30T08:42:47.008Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1175",
+      "title": "Prime Arrangements",
+      "slug": "prime-arrangements",
+      "problemName": "1175-prime-arrangements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/prime-arrangements/",
+      "folderPath": "1175-prime-arrangements/",
+      "readmePath": "1175-prime-arrangements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1175-prime-arrangements.java",
+          "path": "1175-prime-arrangements/1175-prime-arrangements.java",
+          "sha": "b4e211506f4d41f32d3dad9a9ce62143e8d3af20",
+          "lastSyncedAt": "2026-12-30T08:45:05.375Z"
         }
       ]
     },
