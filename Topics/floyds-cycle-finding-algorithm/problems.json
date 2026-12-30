@@ -5,7 +5,7 @@
     "name": "Floyd's Cycle Finding Algorithm",
     "tagId": "122033"
   },
-  "updatedAt": "2026-12-30T08:52:47.610Z",
+  "updatedAt": "2026-12-30T08:56:40.593Z",
   "problems": [
     {
       "frontendId": "141",
@@ -24,6 +24,26 @@
           "path": "0141-linked-list-cycle/0141-linked-list-cycle.java",
           "sha": "61dba25a7a34a61648085e3aa25e31253fcb8117",
           "lastSyncedAt": "2026-12-30T08:52:47.610Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "problemName": "0202-happy-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+      "folderPath": "0202-happy-number/",
+      "readmePath": "0202-happy-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0202-happy-number.java",
+          "path": "0202-happy-number/0202-happy-number.java",
+          "sha": "417f6793880953e95d0f3f0930bb81ac6044cf48",
+          "lastSyncedAt": "2026-12-30T08:56:40.593Z"
         }
       ]
     }
