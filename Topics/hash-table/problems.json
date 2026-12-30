@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T09:02:01.108Z",
+  "updatedAt": "2026-12-30T09:05:59.862Z",
   "problems": [
     {
       "frontendId": "1",
@@ -544,6 +544,26 @@
           "path": "2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.java",
           "sha": "c610039202fd59e32a22fcabf974ec966462d533",
           "lastSyncedAt": "2026-12-30T08:39:57.551Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2729",
+      "title": "Check if The Number is Fascinating",
+      "slug": "check-if-the-number-is-fascinating",
+      "problemName": "2729-check-if-the-number-is-fascinating",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-the-number-is-fascinating/",
+      "folderPath": "2729-check-if-the-number-is-fascinating/",
+      "readmePath": "2729-check-if-the-number-is-fascinating/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2729-check-if-the-number-is-fascinating.py",
+          "path": "2729-check-if-the-number-is-fascinating/2729-check-if-the-number-is-fascinating.py",
+          "sha": "220aea501a637ffd1ff6677e6814ebaba87fdd3a",
+          "lastSyncedAt": "2026-12-30T09:05:59.862Z"
         }
       ]
     },
