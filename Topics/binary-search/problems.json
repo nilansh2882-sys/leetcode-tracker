@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-30T08:46:42.491Z",
+  "updatedAt": "2026-12-30T08:46:58.601Z",
   "problems": [
     {
       "frontendId": "69",
@@ -44,6 +44,26 @@
           "path": "0744-find-smallest-letter-greater-than-target/0744-find-smallest-letter-greater-than-target.java",
           "sha": "95d469a838a04905d480051be7d733bff9221dde",
           "lastSyncedAt": "2026-12-30T08:46:34.486Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "888",
+      "title": "Fair Candy Swap",
+      "slug": "fair-candy-swap",
+      "problemName": "0888-fair-candy-swap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fair-candy-swap/",
+      "folderPath": "0888-fair-candy-swap/",
+      "readmePath": "0888-fair-candy-swap/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0888-fair-candy-swap.java",
+          "path": "0888-fair-candy-swap/0888-fair-candy-swap.java",
+          "sha": "e913a91cfad278f92021a0907fcb29b737804109",
+          "lastSyncedAt": "2026-12-30T08:46:58.601Z"
         }
       ]
     },
