@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:49:11.889Z",
+  "updatedAt": "2026-12-30T08:49:46.080Z",
   "problems": [
     {
       "frontendId": "118",
@@ -84,6 +84,26 @@
           "path": "0414-third-maximum-number/0414-third-maximum-number.java",
           "sha": "e5b81bb531787683acb4108e2ec9461ef3319508",
           "lastSyncedAt": "2026-12-30T08:43:30.181Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "500",
+      "title": "Keyboard Row",
+      "slug": "keyboard-row",
+      "problemName": "0500-keyboard-row",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/keyboard-row/",
+      "folderPath": "0500-keyboard-row/",
+      "readmePath": "0500-keyboard-row/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0500-keyboard-row.java",
+          "path": "0500-keyboard-row/0500-keyboard-row.java",
+          "sha": "ba5087c5e0c99d2791681f5736f529ef85352236",
+          "lastSyncedAt": "2026-12-30T08:49:46.080Z"
         }
       ]
     },
