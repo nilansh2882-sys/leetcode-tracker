@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T08:55:14.897Z",
+  "updatedAt": "2026-12-30T08:56:55.241Z",
   "problems": [
     {
       "frontendId": "43",
@@ -44,6 +44,26 @@
           "path": "0097-interleaving-string/0097-interleaving-string.java",
           "sha": "93f820082b0734284023c36b530726d15adb2e55",
           "lastSyncedAt": "2026-12-30T08:41:05.702Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "171",
+      "title": "Excel Sheet Column Number",
+      "slug": "excel-sheet-column-number",
+      "problemName": "0171-excel-sheet-column-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-number/",
+      "folderPath": "0171-excel-sheet-column-number/",
+      "readmePath": "0171-excel-sheet-column-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0171-excel-sheet-column-number.java",
+          "path": "0171-excel-sheet-column-number/0171-excel-sheet-column-number.java",
+          "sha": "780eba71240bd249c32adabf95cee23fce580b7a",
+          "lastSyncedAt": "2026-12-30T08:56:55.241Z"
         }
       ]
     },
