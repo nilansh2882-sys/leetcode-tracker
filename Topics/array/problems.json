@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:52:08.139Z",
+  "updatedAt": "2026-12-30T08:53:02.134Z",
   "problems": [
     {
       "frontendId": "118",
@@ -584,6 +584,26 @@
           "path": "1528-shuffle-string/1528-shuffle-string.java",
           "sha": "f65bbceb432cb6d841f0ed405f6ff701fce2669d",
           "lastSyncedAt": "2026-12-30T08:49:11.889Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1569",
+      "title": "Number of Ways to Reorder Array to Get Same BST",
+      "slug": "number-of-ways-to-reorder-array-to-get-same-bst",
+      "problemName": "1569-number-of-ways-to-reorder-array-to-get-same-bst",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/",
+      "folderPath": "1569-number-of-ways-to-reorder-array-to-get-same-bst/",
+      "readmePath": "1569-number-of-ways-to-reorder-array-to-get-same-bst/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1569-number-of-ways-to-reorder-array-to-get-same-bst.java",
+          "path": "1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.java",
+          "sha": "86e9fb0b0ff9abf48b060021ea50ebfed3c46dc4",
+          "lastSyncedAt": "2026-12-30T08:53:02.134Z"
         }
       ]
     },
