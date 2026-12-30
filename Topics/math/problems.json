@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T08:53:02.134Z",
+  "updatedAt": "2026-12-30T08:54:11.699Z",
   "problems": [
     {
       "frontendId": "7",
@@ -284,6 +284,26 @@
           "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.java",
           "sha": "3ee469aaa0a707c5c5b83f0c5ab9afa3cfe79ec2",
           "lastSyncedAt": "2026-12-30T08:41:48.132Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "762",
+      "title": "Prime Number of Set Bits in Binary Representation",
+      "slug": "prime-number-of-set-bits-in-binary-representation",
+      "problemName": "0762-prime-number-of-set-bits-in-binary-representation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/prime-number-of-set-bits-in-binary-representation/",
+      "folderPath": "0762-prime-number-of-set-bits-in-binary-representation/",
+      "readmePath": "0762-prime-number-of-set-bits-in-binary-representation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0762-prime-number-of-set-bits-in-binary-representation.java",
+          "path": "0762-prime-number-of-set-bits-in-binary-representation/0762-prime-number-of-set-bits-in-binary-representation.java",
+          "sha": "1d62d006f5ba58db465066392a912d84010f9b06",
+          "lastSyncedAt": "2026-12-30T08:54:11.699Z"
         }
       ]
     },
