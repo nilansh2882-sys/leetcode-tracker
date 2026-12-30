@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T08:51:55.661Z",
+  "updatedAt": "2026-12-30T08:54:24.373Z",
   "problems": [
     {
       "frontendId": "43",
@@ -84,6 +84,26 @@
           "path": "0383-ransom-note/0383-ransom-note.java",
           "sha": "07cbd49f30797346fb5a588841d88bc607168f31",
           "lastSyncedAt": "2026-12-30T08:49:36.396Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0412-fizz-buzz.java",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.java",
+          "sha": "5231f6f80c13d439f1fc95a989e95af2172a90a2",
+          "lastSyncedAt": "2026-12-30T08:54:24.373Z"
         }
       ]
     },
