@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-30T09:03:55.841Z",
+  "updatedAt": "2026-12-30T09:04:06.616Z",
   "problems": [
     {
       "frontendId": "43",
@@ -24,6 +24,26 @@
           "path": "0043-multiply-strings/0043-multiply-strings.java",
           "sha": "eb841204712127449002f9bda3b783cdcbd56f01",
           "lastSyncedAt": "2026-12-30T08:44:18.851Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "0067-add-binary/",
+      "readmePath": "0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0067-add-binary.py",
+          "path": "0067-add-binary/0067-add-binary.py",
+          "sha": "0cd656885a6027e74e82797645456f5a84c0da54",
+          "lastSyncedAt": "2026-12-30T09:04:06.616Z"
         }
       ]
     },
