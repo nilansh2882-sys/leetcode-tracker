@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T08:43:38.484Z",
+  "updatedAt": "2026-12-30T08:43:47.610Z",
   "problems": [
     {
       "frontendId": "118",
@@ -64,6 +64,26 @@
           "path": "0414-third-maximum-number/0414-third-maximum-number.java",
           "sha": "e5b81bb531787683acb4108e2ec9461ef3319508",
           "lastSyncedAt": "2026-12-30T08:43:30.181Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "575",
+      "title": "Distribute Candies",
+      "slug": "distribute-candies",
+      "problemName": "0575-distribute-candies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/distribute-candies/",
+      "folderPath": "0575-distribute-candies/",
+      "readmePath": "0575-distribute-candies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0575-distribute-candies.java",
+          "path": "0575-distribute-candies/0575-distribute-candies.java",
+          "sha": "cd0f2473e3d9286dced29579b4118e192918d2fd",
+          "lastSyncedAt": "2026-12-30T08:43:47.610Z"
         }
       ]
     },
