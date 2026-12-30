@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T09:00:31.798Z",
+  "updatedAt": "2026-12-30T09:02:43.439Z",
   "problems": [
     {
       "frontendId": "7",
@@ -124,6 +124,26 @@
           "path": "0060-permutation-sequence/0060-permutation-sequence.java",
           "sha": "c17db01ffe124bb026743e5c2d15b3346b99cc0e",
           "lastSyncedAt": "2026-12-30T08:40:12.070Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "0066-plus-one/",
+      "readmePath": "0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0066-plus-one.py",
+          "path": "0066-plus-one/0066-plus-one.py",
+          "sha": "4ac80e8a7155c66e6b8a80878cd2d835bf50ca49",
+          "lastSyncedAt": "2026-12-30T09:02:43.439Z"
         }
       ]
     },
