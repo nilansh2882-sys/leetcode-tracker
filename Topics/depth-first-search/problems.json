@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-30T09:04:40.244Z",
+  "updatedAt": "2026-12-30T09:05:08.806Z",
   "problems": [
     {
       "frontendId": "94",
@@ -84,6 +84,26 @@
           "path": "0404-sum-of-left-leaves/0404-sum-of-left-leaves.java",
           "sha": "6c5d77200f7a3415c0067367206e22767ceceda9",
           "lastSyncedAt": "2026-12-30T08:43:17.201Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "687",
+      "title": "Longest Univalue Path",
+      "slug": "longest-univalue-path",
+      "problemName": "0687-longest-univalue-path",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-univalue-path/",
+      "folderPath": "0687-longest-univalue-path/",
+      "readmePath": "0687-longest-univalue-path/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0687-longest-univalue-path.py",
+          "path": "0687-longest-univalue-path/0687-longest-univalue-path.py",
+          "sha": "cc83eba03e3aa22f69800944f51eaf68a168ade5",
+          "lastSyncedAt": "2026-12-30T09:05:08.806Z"
         }
       ]
     },
