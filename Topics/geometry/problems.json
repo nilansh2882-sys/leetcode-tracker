@@ -5,7 +5,7 @@
     "name": "Geometry",
     "tagId": "38"
   },
-  "updatedAt": "2026-12-30T08:48:25.413Z",
+  "updatedAt": "2026-12-30T08:48:40.629Z",
   "problems": [
     {
       "frontendId": "883",
@@ -24,6 +24,26 @@
           "path": "0883-projection-area-of-3d-shapes/0883-projection-area-of-3d-shapes.java",
           "sha": "b37c15b991746d37ebb873fce754a5e3d22a2e23",
           "lastSyncedAt": "2026-12-30T08:48:25.413Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "892",
+      "title": "Surface Area of 3D Shapes",
+      "slug": "surface-area-of-3d-shapes",
+      "problemName": "0892-surface-area-of-3d-shapes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/surface-area-of-3d-shapes/",
+      "folderPath": "0892-surface-area-of-3d-shapes/",
+      "readmePath": "0892-surface-area-of-3d-shapes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0892-surface-area-of-3d-shapes.java",
+          "path": "0892-surface-area-of-3d-shapes/0892-surface-area-of-3d-shapes.java",
+          "sha": "1784ef453b718c867538480b8c874d81bc6a1836",
+          "lastSyncedAt": "2026-12-30T08:48:40.629Z"
         }
       ]
     }
