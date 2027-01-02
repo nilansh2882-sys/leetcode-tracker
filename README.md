@@ -6,17 +6,16 @@ An automated archive of my LeetCode solutions, DSA progress and problem-solving 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 143 | 106 | 32 | 5 |
+| 144 | 107 | 32 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 11 days | 58 |
+| 1 days | 11 days | 59 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-04 | 1 |
 | 2026-11-05 | 2 |
 | 2026-11-08 | 1 |
 | 2026-11-10 | 3 |
@@ -30,15 +29,16 @@ An automated archive of my LeetCode solutions, DSA progress and problem-solving 
 | 2026-12-25 | 1 |
 | 2026-12-26 | 3 |
 | 2026-12-30 | 6 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 67 | 47% |
-| Math | 48 | 34% |
-| String | 35 | 24% |
-| Hash Table | 34 | 24% |
+| Math | 48 | 33% |
+| String | 36 | 25% |
+| Hash Table | 35 | 24% |
 | Sorting | 22 | 15% |
 | Two Pointers | 18 | 13% |
 | Binary Search | 17 | 12% |
@@ -79,7 +79,7 @@ An automated archive of my LeetCode solutions, DSA progress and problem-solving 
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 2 |
 | [Greedy](Topics/greedy/) | 10 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 34 |
+| [Hash Table](Topics/hash-table/) | 35 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Impartial Game](Topics/impartial-game/) | 1 |
 | [Interactive](Topics/interactive/) | 2 |
@@ -106,7 +106,7 @@ An automated archive of my LeetCode solutions, DSA progress and problem-solving 
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 22 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 35 |
+| [String](Topics/string/) | 36 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 8 |
 | [Two Pointers](Topics/two-pointers/) | 18 |
